@@ -110,10 +110,6 @@ Restart workstations and verify successful execution.
 
 ![Startup Script Configuration](startup-script.png)
 
-### Successful Execution
-
-![Successful Execution](successful-execution.png)
-
 ## Project Outcome
 
 Successfully automated the remediation of network configuration issues, reducing support requests and ensuring reliable domain authentication for all users.
